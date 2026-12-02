@@ -1,8 +1,17 @@
+<!-- BLIND-SAFE-RESEARCH-HEADER -->
+<p align="center">
+  <a href="https://orcid.org/0009-0009-7505-1973"><img src="https://img.shields.io/badge/ORCID-0009--0009--7505--1973-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <img src="https://img.shields.io/badge/Reproducibility-SEED%3D42-10b981?style=flat-square" alt="SEED=42" />
+  <a href="https://saptarshisadhu.in/research.html"><img src="https://img.shields.io/badge/Portfolio-Research_Archive-3b82f6?style=flat-square" alt="Research Archive" /></a> [![Preprint DOI](https://img.shields.io/badge/Preprint_DOI-10.21203/rs.3.rs--11793475/v1-0ea5e9?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.21203/rs.3.rs-11793475/v1)
+</p>
+
+> **Manuscript Status**: *With handling editor at an international peer-reviewed journal.* (Target venue withheld during peer review.)
+
 # Ground-Level Ozone Photochemistry, Statistical Distribution Tail Modeling, and Meteorological Machine Learning Generalization across an Urban-Industrial Megacity Airshed
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Target: Atmospheric Environment](https://img.shields.io/badge/Journal-Atmospheric%20Environment%20(Elsevier%2C%20Q1)-0073B1.svg)](https://www.sciencedirect.com/journal/atmospheric-environment)
+[![Target: an international peer-reviewed journal](https://img.shields.io/badge/Journal-Atmospheric%20Environment%20(Elsevier%2C%20Q1)-0073B1.svg)](https://www.sciencedirect.com/journal/atmospheric-environment)
 
 This repository contains the complete open-source reproducibility pipelines, quality-controlled datasets, statistical distribution fitting algorithms, and machine learning forward-transfer architectures accompanying the research manuscript:
 
@@ -10,7 +19,7 @@ This repository contains the complete open-source reproducibility pipelines, qua
 > **Author:** Saptarshi Sadhu (Sole Author)  
 > **Affiliation:** School of Engineering and Technology, Adamas University, Kolkata 700126, India  
 > **Correspondence:** `saptarshi1.sadhu@stu.adamasuniversity.ac.in` | `saptarshisadhuofficial@gmail.com`  
-> **Target Journal:** *Atmospheric Environment* (Elsevier, Q1, Impact Factor: ~4.8–5.4)
+> **Target Journal:** an international peer-reviewed journal (Elsevier, Q1, Impact Factor: ~4.8–5.4)
 
 ---
 
@@ -143,7 +152,7 @@ If you use this code or dataset in your research, please cite:
 @article{sadhu2026atmosphericenvironment,
   title={Ground-Level Ozone Photochemistry, Statistical Distribution Tail Modeling, and Meteorological Machine Learning Generalization across an Urban-Industrial Megacity Airshed},
   author={Sadhu, Saptarshi},
-  journal={Atmospheric Environment},
+  journal={an international peer-reviewed journal},
   year={2026},
   publisher={Elsevier},
   note={Under Review}
