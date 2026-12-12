@@ -19,7 +19,7 @@ This repository contains the complete open-source reproducibility pipelines, qua
 > **Author:** Saptarshi Sadhu (Sole Author)  
 > **Affiliation:** School of Engineering and Technology, Adamas University, Kolkata 700126, India  
 > **Correspondence:** `saptarshi1.sadhu@stu.adamasuniversity.ac.in` | `saptarshisadhuofficial@gmail.com`  
-> **Target Journal:** an international peer-reviewed journal (Elsevier, Q1, Impact Factor: ~4.8–5.4)
+> **Target Journal:** withheld during peer review (blind-safe).
 
 ---
 
@@ -149,12 +149,11 @@ python scripts/export_raw_station_data.py --format csv
 If you use this code or dataset in your research, please cite:
 
 ```bibtex
-@article{sadhu2026atmosphericenvironment,
+@article{sadhu2026ozone,
   title={Ground-Level Ozone Photochemistry, Statistical Distribution Tail Modeling, and Meteorological Machine Learning Generalization across an Urban-Industrial Megacity Airshed},
   author={Sadhu, Saptarshi},
   journal={an international peer-reviewed journal},
   year={2026},
-  publisher={Elsevier},
   note={Under Review}
 }
 ```
