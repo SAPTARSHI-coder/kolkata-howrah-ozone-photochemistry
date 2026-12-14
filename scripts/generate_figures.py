@@ -20,7 +20,7 @@ DATA_PATH = os.path.join(BASE_DIR, "data", "master_cleaned.pkl.gz")
 FIG_DIR = os.path.join(BASE_DIR, "figures")
 os.makedirs(FIG_DIR, exist_ok=True)
 
-# Publication styling (Times New Roman / Serif matching Elsevier style)
+# Publication styling (Times New Roman / Serif journal style)
 plt.rcParams['font.family'] = 'serif'
 plt.rcParams['font.serif'] = ['Times New Roman', 'Times', 'DejaVu Serif']
 plt.rcParams['mathtext.fontset'] = 'stix'
@@ -778,7 +778,7 @@ def generate_figure7():
 # =============================================================
 if __name__ == '__main__':
     print("=" * 65)
-    print("REGENERATING ALL 7 PUBLICATION FIGURES FOR ATMOSPHERIC ENVIRONMENT")
+    print("REGENERATING ALL 7 PUBLICATION FIGURES")
     print("=" * 65)
     generate_figure1()
     generate_figure2()

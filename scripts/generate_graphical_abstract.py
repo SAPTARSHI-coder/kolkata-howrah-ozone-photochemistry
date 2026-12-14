@@ -1,5 +1,5 @@
 """
-Generate Publication-Grade Graphical Abstract for Atmospheric Environment (Elsevier)
+Generate Publication-Grade Graphical Abstract
 Image dimensions: 1600 x 850 pixels at 300 DPI (approx 2:1 aspect ratio)
 """
 
@@ -18,7 +18,7 @@ ax.axis('off')
 # Main Title Banner
 ax.text(50, 96.5, "Ground-Level Ozone Photochemistry, Tail Modeling & ML Transferability across Kolkata–Howrah",
         fontsize=15, fontweight='bold', ha='center', va='center', color='#1a252f')
-ax.text(50, 93.0, "13 CAAQMS Stations | 2024–2025 Continuous Telemetry (16.1M Records) | Elsevier Atmospheric Environment",
+ax.text(50, 93.0, "13 CAAQMS Stations | 2024–2025 Continuous Telemetry (16.1M Records)",
         fontsize=10.5, fontstyle='italic', ha='center', va='center', color='#7f8c8d')
 
 # Panel 1: (x: 2 to 32, y: 5 to 88) - Statistical Distribution Modeling
